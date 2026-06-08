@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="njUjZWET0keCwJf_YyRqmQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="fa5ba4bb-368f-4401-b3b2-3cdcfb40669f" CvTextArea="22, 61, 30, 17" CvTextArgument="File" CvType="Text" DesignTimeRectangle="22, 61, 30, 17" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="4a626550-d37a-438c-abe9-f599fbf960d8" ScopeSelectorArgument="&lt;wnd app='notepad.exe' appid='Microsoft.WindowsNotepad_8wekyb3d8bbwe!App' title='*email handle otp handle - Notepad' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="ecc5981b06a724209afde47e0ef27639.jpg" xmlns="">06A7QjUYvT0aMwWK7phO1wA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

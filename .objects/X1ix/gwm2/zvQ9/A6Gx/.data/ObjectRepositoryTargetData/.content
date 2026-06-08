@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="R6VbevxZ8Ui82rT6XNj1IQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="25464813-9f6b-4af3-9cec-9486bef0ecd7" CvTextArea="22, 61, 30, 17" CvTextArgument="File" CvType="Text" DesignTimeRectangle="22, 61, 30, 17" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="7efcbb16-6578-4a3c-aa0d-b7dd9719aacd" ScopeSelectorArgument="&lt;wnd app='notepad.exe' appid='Microsoft.WindowsNotepad_8wekyb3d8bbwe!App' title='Untitled - Notepad' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="e65408187aa99b4634132fe9f661519f.jpg" xmlns="">0UPOUS5jvOUiGbzQaO1Qclw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Your success rate is 10…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "YYAEbIiR5EeekPaZXEPp6w",
+  "Reference": "uexYO_Xce0GWho8OajHSIQ/YYAEbIiR5EeekPaZXEPp6w",
+  "ParentRef": "uexYO_Xce0GWho8OajHSIQ/ccwbOCaUsEeq--2eryOJUA",
+  "Created": "2026-06-08T17:35:34.0907341Z",
+  "Updated": "2026-06-08T17:35:34.0907341Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

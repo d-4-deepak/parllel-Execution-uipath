@@ -1,0 +1,12 @@
+﻿{
+  "Name": "email handle otp handle - Notepad",
+  "Type": "App",
+  "Id": "X1ix_sDz8kKycSA2a3N4Cg",
+  "Reference": "uexYO_Xce0GWho8OajHSIQ/X1ix_sDz8kKycSA2a3N4Cg",
+  "Created": "2026-06-07T11:28:08.6538475Z",
+  "Updated": "2026-06-07T11:28:08.6538475Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.31.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
